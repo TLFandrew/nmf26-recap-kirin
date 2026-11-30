@@ -56,6 +56,8 @@ figcaption{font-size:14px;color:var(--soft)}
 .gal .tall{grid-row:1 / span 2;grid-column:2}
 .gal .tall img{flex:1 1 0;min-height:0;height:0}
 @media (max-width:640px){.gal{grid-template-columns:1fr}.gal .tall{grid-row:auto;grid-column:auto}.gal .tall img{aspect-ratio:3/4;height:auto;flex:none}}
+.crowd{aspect-ratio:1800/499}
+@media (max-width:640px){.crowd{aspect-ratio:4/3;object-position:30% 50%}}
 .logos{display:flex;flex-wrap:wrap;align-items:center;gap:20px 32px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;font-weight:500}
@@ -159,6 +161,10 @@ figcaption{font-size:14px;color:var(--soft)}
 <section>
 <div class="wrap">
 <h2>Who was there</h2>
+<figure>
+<img src="/assets/crowd-night.jpg" alt="A large crowd at night among the NightMarket.fun vendor tents and dining tables at Lakeline Park" class="crowd" style="width:100%;border-radius:24px;object-fit:cover">
+<figcaption>About 2,500 guests made their way to Lakeline Park on November 14.</figcaption>
+</figure>
 <div class="grid">
 <div class="tile line"><p class="num">~2,500</p><p>guests on site</p></div>
 <div class="tile line"><p class="num">85%</p><p>from Austin and the Cedar Park NW-suburban corridor</p><p class="sub">a local Central Texas crowd</p></div>
